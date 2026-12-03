@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PWD Assist is a student project that gives information, an accessibility directory, assistance guides, and emergency contacts for Persons with Disabilities in the Philippines.">
+  <title>PWD Assist | Accessibility Assistance System</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <!-- SIDEBAR NAVIGATION -->
+  <nav class="sidebar" aria-label="Main navigation">
+    <div class="brand">
+      <div class="brand-icon"><img src="images/logo.svg" alt="" class="brand-logo"></div>
+      <h1>PWD ASSIST</h1>
+      <p>Information and<br>accessibility assistance<br>system</p>
+    </div>
+
+    <div class="navigation">
+      <button class="nav-link active" data-page="home" aria-current="page"><img src="images/home.svg" alt="" class="nav-icon"> Home</button>
+      <button class="nav-link" data-page="information"><img src="images/info.svg" alt="" class="nav-icon"> PWD Information</button>
+      <button class="nav-link" data-page="directory"><img src="images/location.svg" alt="" class="nav-icon"> Accessibility Directory</button>
+      <button class="nav-link" data-page="guide"><img src="images/book.svg" alt="" class="nav-icon"> Assistance Guide</button>
+      <button class="nav-link" data-page="announcements"><img src="images/Notif.svg" alt="" class="nav-icon"> Announcement</button>
+      <button class="nav-link" data-page="contacts"><img src="images/phone.svg" alt="" class="nav-icon"> Emergency Contacts</button>
+    </div>
+
+    <div class="sidebar-footer">ACCESSIBILITY FOR EVERYONE</div>
+  </nav>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="main-content" id="mainContent">
+
+    <!-- HOME PAGE -->
+    <div class="page active" id="home">
+      <div class="welcome-banner">
+        <div>
+          <p class="eyebrow">WELCOME TO</p>
+          <h2>PWD Assist!</h2>
+        </div>
+        <p class="welcome-copy">Your one stop platform for information,<br>accessibility resources, and support for<br>Persons with Disabilities.</p>
+        <div class="banner-symbol"><img src="images/logo.svg" alt="" class="banner-logo"></div>
+      </div>
+
+      <div class="feature-grid">
+        <button class="feature-card" data-go="information">
+          <span class="feature-icon"><img src="images/clipboard.svg" alt="" class="feature-img"></span>
+          <strong>PWD<br>Information</strong>
+          <small>Know your rights and benefits</small>
+        </button>
+        <button class="feature-card" data-go="directory">
+          <span class="feature-icon"><img src="images/location.svg" alt="" class="feature-img"></span>
+          <strong>Accessibility<br>Directory</strong>
+          <small>Find nearby helpful facilities</small>
+        </button>
+        <button class="feature-card" data-go="guide">
+          <span class="feature-icon"><img src="images/book.svg" alt="" class="feature-img"></span>
+          <strong>Assistance<br>Guide</strong>
+          <small>Learn how to get assistance</small>
+        </button>
+        <button class="feature-card" data-go="announcements">
+          <span class="feature-icon"><img src="images/Notif.svg" alt="" class="feature-img"></span>
+          <strong>Announcement</strong>
+          <small>Read the latest updates</small>
+        </button>
+      </div>
+
+      <div class="support-banner">
+        <div class="support-icon"><img src="images/phone.svg" alt="" class="support-img"></div>
+        <div>
+          <h2>Emergency Contacts</h2>
+          <p>Important hotlines you can call in an emergency.</p>
+        </div>
+        <button class="primary-button" data-go="contacts">View Hotlines →</button>
+      </div>
+
+      <p class="disclaimer">Student project prototype/Information should be verified with the government office.</p>
+    </div>
+
+    <!-- PWD INFORMATION PAGE -->
+    <div class="page" id="information">
+      <div class="page-banner">
+        <img src="images/clipboard.svg" alt="" class="page-banner-icon">
+        <div>
+          <p class="eyebrow">LEARN AND UNDERSTAND</p>
+          <h2>PWD Information</h2>
+        </div>
+      </div>
+
+      <div class="content-panel">
+        <h3>Information for Persons with Disabilities</h3>
+        <p class="intro">This section provides general information about the rights, services, and assistance available to Persons with Disabilities (PWDs) in the Philippines.</p>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <img src="images/scale.svg" alt="" class="info-icon">
+            <h3>PWD Rights</h3>
+            <p>Learn about equal opportunities, accessibility, and protection against discrimination.</p>
+          </div>
+          <div class="info-card">
+            <img src="images/card.svg" alt="" class="info-icon">
+            <h3>PWD ID</h3>
+            <p>A PWD identification card helps qualified individuals access applicable benefits and services.</p>
+          </div>
+          <div class="info-card">
+            <img src="images/hospital.svg" alt="" class="info-icon">
+            <h3>Health Services</h3>
+            <p>Ask authorized offices and healthcare providers about available medical assistance.</p>
+          </div>
+          <div class="info-card">
+            <img src="images/handshake.svg" alt="" class="info-icon">
+            <h3>Government Support</h3>
+            <p>Learn where to ask about programs and services offered by local government offices.</p>
+          </div>
+        </div>
+
+        <div class="notice"><strong>Reminder:</strong> Requirements and benefits may vary. Confirm current details with your local PDAO or the relevant government agency.</div>
+      </div>
+    </div>
+
+    <!-- ACCESSIBILITY DIRECTORY PAGE -->
+    <div class="page" id="directory">
+      <div class="search-wrap">
+        <label for="directorySearch" class="visually-hidden">Search the accessibility directory</label>
+        <input id="directorySearch" type="text" placeholder="Search hospitals, centers, or facilities..." autocomplete="off">
+        <img src="images/search.svg" alt="" class="search-icon">
+      </div>
+
+      <div class="page-banner directory-banner">
+        <img src="images/location.svg" alt="" class="page-banner-icon">
+        <div>
+          <p class="eyebrow">FIND ACCESSIBLE SERVICES IN METRO MANILA</p>
+          <h2>Accessibility Directory</h2>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <button class="filter-button selected" data-filter="All" aria-pressed="true">All</button>
+        <button class="filter-button" data-filter="Hospital" aria-pressed="false">Hospitals</button>
+        <button class="filter-button" data-filter="Center" aria-pressed="false">Centers</button>
+        <button class="filter-button" data-filter="PWD Facility" aria-pressed="false">PWD Facilities</button>
+      </div>
+
+      <p id="directoryStatus" class="visually-hidden" aria-live="polite"></p>
+
+      <div class="directory-list" id="directoryList">
+
+        <!-- NATIONAL PWD AGENCIES (NCR-BASED) -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">National PWD Agencies (Metro Manila)</h3>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>National Council on Disability Affairs (NCDA)</h4>
+              <p>NCDA Building, Vasra, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=National+Council+on+Disability+Affairs+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>DSWD Central Office</h4>
+              <p>Batasan Pambansa Complex, Constitution Hills, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=DSWD+Central+Office+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Department of Health (DOH) Central Office</h4>
+              <p>San Lazaro Compound, Rizal Avenue, Sta. Cruz, Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Department+of+Health+Central+Office+Manila" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>PhilHealth Main Office</h4>
+              <p>Citystate Centre, Shaw Boulevard, Pasig City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=PhilHealth+Main+Office+Pasig+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CALOOCAN -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Caloocan City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Caloocan City Medical Center</h4>
+              <p>5th Avenue, Grace Park, Caloocan City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Caloocan+City+Medical+Center" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Dr. Jose N. Rodriguez Memorial Hospital</h4>
+              <p>Tala, Caloocan City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Dr+Jose+N+Rodriguez+Memorial+Hospital+Tala+Caloocan" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Caloocan City PDAO</h4>
+              <p>Caloocan City Hall, Caloocan City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Caloocan+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAS PIÑAS -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Las Piñas City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Las Piñas General Hospital and Satellite Trauma Center</h4>
+              <p>Diego Cera Avenue, Las Piñas City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Las+Pinas+General+Hospital+and+Satellite+Trauma+Center" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Perpetual Help Medical Center — Las Piñas</h4>
+              <p>Alabang–Zapote Road, Las Piñas City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Perpetual+Help+Medical+Center+Las+Pinas" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Las Piñas City PDAO</h4>
+              <p>Las Piñas City Hall, Las Piñas City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Las+Pinas+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAKATI -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Makati City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Makati Medical Center</h4>
+              <p>2 Amorsolo Street, Legazpi Village, Makati City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Makati+Medical+Center" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Ospital ng Makati</h4>
+              <p>Sampiro Street, Pembo, Makati City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ospital+ng+Makati" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Makati City PDAO</h4>
+              <p>Makati City Hall, J.P. Rizal Street, Makati City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Makati+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MALABON -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Malabon City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Ospital ng Malabon</h4>
+              <p>F. Sevilla Boulevard, Malabon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ospital+ng+Malabon" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Malabon City PDAO</h4>
+              <p>Malabon City Hall, Malabon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Malabon+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MANDALUYONG -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Mandaluyong City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Mandaluyong City Medical Center</h4>
+              <p>Boni Avenue, Mandaluyong City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Mandaluyong+City+Medical+Center" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>National Center for Mental Health</h4>
+              <p>Nueve de Pebrero Street, Mauway, Mandaluyong City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=National+Center+for+Mental+Health+Mandaluyong" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Mandaluyong City PDAO</h4>
+              <p>Mandaluyong City Hall, Maysilo Circle, Mandaluyong City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Mandaluyong+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MANILA -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">City of Manila</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Philippine General Hospital</h4>
+              <p>Taft Avenue, Ermita, Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Philippine+General+Hospital+Manila" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Jose Reyes Memorial Medical Center</h4>
+              <p>Rizal Avenue, Sta. Cruz, Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Jose+Reyes+Memorial+Medical+Center+Manila" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Ospital ng Maynila Medical Center</h4>
+              <p>Quirino Avenue, Malate, Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ospital+ng+Maynila+Medical+Center" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Tondo Medical Center</h4>
+              <p>Balut, Tondo, Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Tondo+Medical+Center+Manila" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>San Lazaro Hospital</h4>
+              <p>Quirino Avenue, Sta. Cruz, Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Lazaro+Hospital+Manila" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Dr. Jose Fabella Memorial Hospital</h4>
+              <p>Tayuman Street, Sta. Cruz, Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Dr+Jose+Fabella+Memorial+Hospital+Manila" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Manila City PDAO</h4>
+              <p>Manila City Hall, Ermita, Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Manila+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MARIKINA -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Marikina City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Amang Rodriguez Memorial Medical Center</h4>
+              <p>Sumulong Highway, Sto. Niño, Marikina City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Amang+Rodriguez+Memorial+Medical+Center+Marikina" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Marikina Valley Medical Center</h4>
+              <p>Sumulong Highway, Marikina City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Marikina+Valley+Medical+Center" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Marikina City PDAO</h4>
+              <p>Marikina City Hall, Marikina City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Marikina+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MUNTINLUPA -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Muntinlupa City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Ospital ng Muntinlupa</h4>
+              <p>Civic Drive, Alabang, Muntinlupa City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ospital+ng+Muntinlupa" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>Research Institute for Tropical Medicine (RITM)</h4>
+              <p>Filinvest Corporate City, Alabang, Muntinlupa City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Research+Institute+for+Tropical+Medicine+Alabang" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>Elsie Gaches Village</h4>
+              <p>Alabang, Muntinlupa City — Residential care for children and adults with disabilities</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Elsie+Gaches+Village+Alabang+Muntinlupa" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Muntinlupa City PDAO</h4>
+              <p>Muntinlupa City Hall, Putatan, Muntinlupa City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Muntinlupa+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- NAVOTAS -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Navotas City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Navotas City Hospital</h4>
+              <p>M. Naval Street, Navotas City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Navotas+City+Hospital" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Navotas City PDAO</h4>
+              <p>Navotas City Hall, Navotas City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Navotas+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PARAÑAQUE -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Parañaque City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Ospital ng Parañaque</h4>
+              <p>Dr. A. Santos Avenue, Sucat, Parañaque City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ospital+ng+Paranaque" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Olivarez General Hospital</h4>
+              <p>Dr. A. Santos Avenue, Parañaque City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Olivarez+General+Hospital+Paranaque" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Parañaque City PDAO</h4>
+              <p>Parañaque City Hall, Parañaque City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Paranaque+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASAY -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Pasay City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Pasay City General Hospital</h4>
+              <p>P. Burgos Street, Pasay City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pasay+City+General+Hospital" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>Philippine National School for the Blind</h4>
+              <p>Leveriza Street, Pasay City — Education and training for the visually impaired</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Philippine+National+School+for+the+Blind+Pasay" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>Philippine National School for the Deaf</h4>
+              <p>Pasay City — Education and support for the deaf and hard of hearing</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Philippine+National+School+for+the+Deaf+Pasay" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Pasay City PDAO</h4>
+              <p>Pasay City Hall, F.B. Harrison Street, Pasay City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pasay+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASIG -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Pasig City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Rizal Medical Center</h4>
+              <p>Pasig Boulevard, Bagong Ilog, Pasig City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Rizal+Medical+Center+Pasig+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>The Medical City</h4>
+              <p>Ortigas Avenue, Pasig City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=The+Medical+City+Pasig" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Pasig City General Hospital</h4>
+              <p>Pasig City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pasig+City+General+Hospital" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Pasig City PDAO</h4>
+              <p>Pasig City Hall, Caruncho Avenue, Pasig City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pasig+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PATEROS -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Pateros</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Pateros District Hospital</h4>
+              <p>Pateros, Metro Manila</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pateros+District+Hospital" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Pateros Municipal PDAO</h4>
+              <p>Pateros Municipal Hall, Pateros</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pateros+Municipal+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUEZON CITY -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Quezon City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>East Avenue Medical Center</h4>
+              <p>East Avenue, Diliman, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=East+Avenue+Medical+Center+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Veterans Memorial Medical Center</h4>
+              <p>North Avenue, Diliman, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Veterans+Memorial+Medical+Center+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Quezon City General Hospital</h4>
+              <p>Seminary Road, EDSA, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Quezon+City+General+Hospital" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>St. Luke's Medical Center — Quezon City</h4>
+              <p>279 E. Rodriguez Sr. Avenue, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=St+Luke%27s+Medical+Center+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>Philippine Heart Center</h4>
+              <p>East Avenue, Diliman, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Philippine+Heart+Center+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>National Kidney and Transplant Institute</h4>
+              <p>East Avenue, Diliman, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=National+Kidney+and+Transplant+Institute+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>Lung Center of the Philippines</h4>
+              <p>Quezon Avenue, Diliman, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Lung+Center+of+the+Philippines+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>Philippine Children's Medical Center</h4>
+              <p>Quezon Avenue, Diliman, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Philippine+Children%27s+Medical+Center+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Center">
+            <div class="directory-icon"><img src="images/building.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">CENTER</span>
+              <h4>Philippine Orthopedic Center</h4>
+              <p>Banawe Street, Quezon City — Rehabilitation and orthopedic care</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Philippine+Orthopedic+Center+Quezon+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Quezon City PDAO</h4>
+              <p>Quezon City Hall, Elliptical Road, Quezon City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Quezon+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SAN JUAN -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">San Juan City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Cardinal Santos Medical Center</h4>
+              <p>Wilson Street, Greenhills, San Juan City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Cardinal+Santos+Medical+Center+San+Juan" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>San Juan City Hospital</h4>
+              <p>San Juan City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Juan+City+Hospital" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>San Juan City PDAO</h4>
+              <p>San Juan City Hall, San Juan City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Juan+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAGUIG -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Taguig City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Taguig–Pateros District Hospital</h4>
+              <p>Taguig City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Taguig+Pateros+District+Hospital" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>St. Luke's Medical Center — Global City</h4>
+              <p>Rizal Drive, Bonifacio Global City, Taguig City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=St+Luke%27s+Medical+Center+Global+City" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Taguig City PDAO</h4>
+              <p>Taguig City Hall, Gen. Luna Street, Taguig City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Taguig+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- VALENZUELA -->
+        <div class="directory-group">
+          <h3 class="directory-group-title">Valenzuela City</h3>
+
+          <div class="directory-card" data-category="Hospital">
+            <div class="directory-icon"><img src="images/hospital.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">HOSPITAL</span>
+              <h4>Valenzuela Medical Center</h4>
+              <p>MacArthur Highway, Karuhatan, Valenzuela City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Valenzuela+Medical+Center" target="_blank">View location ↗</a>
+            </div>
+          </div>
+
+          <div class="directory-card" data-category="PWD Facility">
+            <div class="directory-icon"><img src="images/wheelchair.svg" alt="" class="dir-icon"></div>
+            <div>
+              <span class="tag">PWD FACILITY</span>
+              <h4>Valenzuela City PDAO</h4>
+              <p>Valenzuela City Hall, MacArthur Highway, Valenzuela City</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Valenzuela+City+Hall" target="_blank">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="disclaimer">Directory entries cover hospitals, centers, and PWD facilities across Metro Manila's 16 cities and Pateros. Always verify addresses, contact details, and accessibility features before visiting.</p>
+    </div>
+
+    <!-- ASSISTANCE GUIDE PAGE -->
+    <div class="page" id="guide">
+      <div class="page-banner">
+        <img src="images/book.svg" alt="" class="page-banner-icon">
+        <div>
+          <p class="eyebrow">STEP-BY-STEP HELP</p>
+          <h2>Assistance Guide</h2>
+        </div>
+      </div>
+
+      <div class="content-panel">
+        <h3>How to Apply for a PWD ID</h3>
+        <p class="intro">The following is a general guide. Contact your local Persons with Disability Affairs Office (PDAO) for the latest requirements and process.</p>
+
+        <div class="steps">
+          <div class="step">
+            <span class="step-number">1</span>
+            <div>
+              <h3>Prepare your documents</h3>
+              <p>Ask your local PDAO about the current application form and supporting documents required.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-number">2</span>
+            <div>
+              <h3>Visit your local PDAO</h3>
+              <p>Submit your application to the designated office in your city or municipality.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-number">3</span>
+            <div>
+              <h3>Follow the assessment process</h3>
+              <p>Follow the instructions given by the authorized personnel. Additional verification may be required.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-number">4</span>
+            <div>
+              <h3>Wait for the application update</h3>
+              <p>Ask the office about processing time and how you will be notified.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="notice">Always use official government channels for updated requirements and assistance.</div>
+      </div>
+    </div>
+
+    <!-- ANNOUNCEMENTS PAGE -->
+    <div class="page" id="announcements">
+      <div class="page-banner">
+        <img src="images/Notif.svg" alt="" class="page-banner-icon">
+        <div>
+          <p class="eyebrow">LATEST UPDATES</p>
+          <h2>Announcements</h2>
+        </div>
+      </div>
+
+      <div class="content-panel">
+        <div class="announcement-list">
+          <div class="announcement-card">
+            <span class="tag">GENERAL INFORMATION</span>
+            <h3>Check with your local PDAO for PWD services</h3>
+            <p>For application schedules, requirements, and local programs, contact the Persons with Disability Affairs Office in your city or municipality.</p>
+            <small>Posted: Sample lang po</small>
+          </div>
+          <div class="announcement-card">
+            <span class="tag">ACCESSIBILITY</span>
+            <h3>Help make public spaces more accessible</h3>
+            <p>Report accessibility concerns to the appropriate local government office or facility management.</p>
+            <small>Posted: Sample lang po</small>
+          </div>
+          <div class="announcement-card">
+            <span class="tag">WEBSITE UPDATE</span>
+            <h3>Welcome to PWD Assist</h3>
+            <p>This student project prototype brings useful information, directory links, and assistance guides together in one place.</p>
+            <small>Posted: Sample lang po</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EMERGENCY CONTACTS PAGE -->
+    <div class="page" id="contacts">
+      <div class="page-banner">
+        <img src="images/phone.svg" alt="" class="page-banner-icon">
+        <div>
+          <p class="eyebrow">CALL FOR HELP</p>
+          <h2>Emergency Contacts</h2>
+        </div>
+      </div>
+
+      <div class="content-panel">
+        <h3>Philippine Emergency Hotlines</h3>
+        <p class="intro">Important numbers you can call during an emergency. Static list lang ito, walang database at walang internet connection na kailangan.</p>
+
+        <div class="notice">
+          <strong>Kung may nasa panganib, tumawag agad sa 911.</strong>
+          Sabihin ang lugar, kung ano ang nangyari, at kung ilan ang tao na kailangan ng tulong.
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="tag">NATIONAL</span>
+            <h3>National Emergency Hotline</h3>
+            <p>Police, fire, at medical emergency sa buong bansa.</p>
+            <a class="contact-number" href="tel:911">911</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">POLICE</span>
+            <h3>Philippine National Police (PNP)</h3>
+            <p>Pulisya at peace and order concerns.</p>
+            <a class="contact-number" href="tel:117">117</a>
+            <a class="contact-number" href="tel:+63287220650">(02) 8722-0650</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">FIRE</span>
+            <h3>Bureau of Fire Protection (BFP)</h3>
+            <p>Sunog at fire emergency.</p>
+            <a class="contact-number" href="tel:+63284260219">(02) 8426-0219</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">MEDICAL</span>
+            <h3>Philippine Red Cross</h3>
+            <p>Ambulance, first aid, at blood services.</p>
+            <a class="contact-number" href="tel:143">143</a>
+            <a class="contact-number" href="tel:+63285270000">(02) 8527-0000</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">DISASTER</span>
+            <h3>NDRRMC</h3>
+            <p>National Disaster Risk Reduction and Management Council.</p>
+            <a class="contact-number" href="tel:+63289115061">(02) 8911-5061 to 65</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">SOCIAL SERVICES</span>
+            <h3>DSWD</h3>
+            <p>Department of Social Welfare and Development.</p>
+            <a class="contact-number" href="tel:+63289318101">(02) 8931-8101 to 07</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">TRAFFIC</span>
+            <h3>MMDA</h3>
+            <p>Traffic, road emergency, at flood concerns sa Metro Manila.</p>
+            <a class="contact-number" href="tel:136">136</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">SEA</span>
+            <h3>Philippine Coast Guard (PCG)</h3>
+            <p>Emergency sa dagat at maritime rescue.</p>
+            <a class="contact-number" href="tel:+63285278481">(02) 8527-8481 to 89</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">WEATHER</span>
+            <h3>PAGASA</h3>
+            <p>Weather forecasts at typhoon updates.</p>
+            <a class="contact-number" href="tel:+63282840800">(02) 8284-0800</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="tag">EARTHQUAKE</span>
+            <h3>PHIVOLCS</h3>
+            <p>Earthquake at volcano updates.</p>
+            <a class="contact-number" href="tel:+63284261468">(02) 8426-1468 to 79</a>
+          </div>
+        </div>
+
+        <p class="disclaimer">Pwede magbago ang mga numero, kaya i-check pa rin sa official website ng ahensya. Student project lang ito.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
